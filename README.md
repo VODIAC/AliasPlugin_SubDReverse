@@ -1,26 +1,26 @@
 # SubD Reverse · Autodesk Alias 逆向还原工具
 
-拿到一组由 SubD 转出的 NURBS 曲面，想再拉一拉控制点、改一改造型？**SubD Reverse** 可以从这些曲面重建控制笼，生成能在 Alias 里继续编辑的原生 SubD 模型。
+拿到一组由 SubD 转出的 NURBS 曲面，想再还原回可调状态？**SubD Reverse** 可以从这些曲面重建控制点，生成能继续编辑的原生 SubD 模型。
 
-即使模型已经开孔、裁边，或混有其他曲面，也可以用 **Auto Recover** 选择需要还原的部分。已有 SubD 模型的用户，还可以单独使用投影和修剪工具。
+即使模型已经开孔、裁切，甚至被删去了用不到的部分，也可以完美还原。
 
-**[⬇️ 下载最新版插件](https://github.com/VODIAC/AliasPlugin_SubDReverse/releases/latest/download/alias_subd_reverse.py)**　·　[查看更新记录](https://github.com/VODIAC/AliasPlugin_SubDReverse/releases)　·　[反馈问题](https://github.com/VODIAC/AliasPlugin_SubDReverse/issues)
+**[⬇️ 下载最新版插件](https://github.com/VODIAC/AliasPlugin_SubDReverse/releases/latest/download/alias_subd_reverse.py)**　·　**[🗒️查看更新记录](https://github.com/VODIAC/AliasPlugin_SubDReverse/releases)**　·　**[💻功能演示](https://www.bilibili.com/video/BV1x8UYzkEEv)**
 
-> 适用于 Windows 版 Autodesk Alias 2027.1 及以上。三个工具都在一个 Python 文件里，无需另装第三方软件。请从 Releases 下载 `alias_subd_reverse.py`，仓库 main 分支中的文件是早期版本。
-
-## 🧭 该用哪个工具？
-
-| 我想做什么 | Palette 短名 | 命令 |
-| --- | --- | --- |
-| 把一组 NURBS 曲面还原成可编辑的 SubD | **Sd Rev** | [SubD Reverse](#reverse) |
-| 用已有的面上线修剪 SubD，减少切完后边缘残缺的问题 | **SdTrim** | [SubD Trim Repair](#trim) |
-| 把空间曲线投到弯曲的 SubD 上，尽量避开背面 | **SdProj** | [SubD Project](#project) |
+> 最新版本适用于 Alias 2027.1 及以上，免安装、加载即用。请从上方**下载链接**获取 `alias_subd_reverse.py`。此外，如果你只有2024以上的老版本，可以去上方**更新记录**里找到0.6.1版本Plugin文件，也可以用，安装方法一样。
 
 ## 📦 安装与打开
 
-1. 下载上面的 `alias_subd_reverse.py`，打开 Alias 的 **Plug-in Manager**。
-2. 点击 **＋**，选择下载的 Python 文件，启用 **SubD Reverse**。
-3. 在 Palette 中找到带小三角的工具图标。**长按图标**即可在三个命令之间切换。图标随上次使用的命令变化，看到 SdTrim 或 SdProj 也能从这里切回 Sd Rev。
+1. 下载 `alias_subd_reverse.py`，在 Alias 顶部菜单的 Utilities 中打开 **Plug-in Manager**。
+2. 点击 **＋**，选择下载的 Python 文件，启用 **SubD Reverse**插件。
+3. 在 Palette 的 Subdivision 栏，找到带小三角的工具图标。**长按图标**即可在三个命令之间切换。核心功能是其中的SubD Reverse命令。
+
+## 🧭 该用哪个工具？
+
+| 我想做什么 | 命令 |
+| --- | --- |
+| 把一组 NURBS 曲面还原成可编辑的 SubD | [SubD Reverse](#reverse) |
+| 修剪 SubD 时，避免裁切后边缘残缺、破洞 | [SubD Trim Repair](#trim) |
+| 把空间曲线一键投到 SubD 上，避开背面 | [SubD Project](#project) |
 
 <a id="reverse"></a>
 
@@ -100,4 +100,6 @@
 逆向还原最适合原本由 SubD 转出的 NURBS 面片。大量缺面、任意拼接的曲面或很大的断口，都可能缺少足够的几何信息。建议先保留原件，重点检查外轮廓、孔洞和锐边，再决定是否替换。
 
 遇到问题，欢迎[提交 Issue](https://github.com/VODIAC/AliasPlugin_SubDReverse/issues)。附上 **Alias 版本、使用的命令、操作步骤和出错位置截图**，如果能提供只保留问题区域的样例文件，就更容易复现。
+
+也可以联系我的微信vodivodi，可以加群问问题、也欢迎交流Alias开发🍻🍻
 
