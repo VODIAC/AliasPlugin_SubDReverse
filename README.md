@@ -4,7 +4,7 @@
 
 即使模型已经开孔、裁切，甚至被删去了用不到的部分，也可以完美还原。
 
-**[⬇️ 下载最新版插件](https://github.com/VODIAC/AliasPlugin_SubDReverse/releases/latest/download/alias_subd_reverse.py)**　·　**[🗒️查看更新记录](https://github.com/VODIAC/AliasPlugin_SubDReverse/releases)**　·　**[💻功能演示](https://www.bilibili.com/video/BV1x8UYzkEEv)**
+**[⬇️ 下载最新版插件](https://github.com/VODIAC/AliasPlugin_SubDReverse/releases/tag/v0.6.5/download/alias_subd_reverse.py)**　·　**[🗒️查看更新记录](https://github.com/VODIAC/AliasPlugin_SubDReverse/releases)**　·　**[💻功能演示](https://www.bilibili.com/video/BV1x8UYzkEEv)**
 
 > 最新版本适用于 Alias 2027.1 及以上，免安装、加载即用。请从上方**下载链接**获取 `alias_subd_reverse.py`。此外，如果你只有2024以上的老版本，可以去上方**更新记录**里找到0.6.5.1版本Plugin文件，也可以用，安装方法一样。
 
