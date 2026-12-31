@@ -6,7 +6,7 @@
 
 **[⬇️ Alias 2027.1+（Python）](https://github.com/VODIAC/AliasPlugin_SubDReverse/releases/download/v0.6.5/alias_subd_reverse.py)**　·　**[⬇️ Alias 2024+（C++）](https://github.com/VODIAC/AliasPlugin_SubDReverse/releases/download/v0.6.5.1/alias_subd_reverse.plugin)**　·　**[🗒️ 查看更新记录](https://github.com/VODIAC/AliasPlugin_SubDReverse/releases)**　·　**[💻 功能演示](https://www.bilibili.com/video/BV1x8UYzkEEv)**
 
-> 最新版本适用于 Alias 2027.1 及以上，免安装、加载即用。请从上方**下载链接**获取 `alias_subd_reverse.py`。此外，如果你只有2024以上的老版本，可以去上方**更新记录**里找到0.6.5.1版本Plugin文件，也可以用，安装方法一样。
+> 从上方**下载链接**获取插件，照后文步骤安装。最新版用于 Alias 2027.1 及以上；2024以上的老版本需要下载plugin格式。
 
 ## 📦 安装与打开
 
